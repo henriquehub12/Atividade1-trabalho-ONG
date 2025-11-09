@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cadastro — ONG Exemplo</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">ONG Exemplo</a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <h1>Formulário de Cadastro</h1>
+    <p>Preencha seus dados para participar como voluntário ou apoiador.</p>
+
+    <form id="form-cadastro" action="#" method="post" novalidate>
+      <fieldset>
+        <legend>Dados pessoais</legend>
+
+        <label for="nome">Nome completo</label>
+        <input id="nome" name="nome" type="text" required minlength="3" placeholder="Seu nome completo" />
+
+        <label for="email">E‑mail</label>
+        <input id="email" name="email" type="email" required placeholder="seu@exemplo.com" />
+
+        <label for="cpf">CPF</label>
+        <input id="cpf" name="cpf" type="text" inputmode="numeric" required pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" placeholder="000.000.000-00" />
+
+        <label for="telefone">Telefone</label>
+        <input id="telefone" name="telefone" type="tel" inputmode="tel" required pattern="\(\d{2}\) \d{4,5}-\d{4}" placeholder="(11) 99999-9999" />
+
+        <label for="nasc">Data de nascimento</label>
+        <input id="nasc" name="nasc" type="date" required />
+
+      </fieldset>
+
+      <fieldset>
+        <legend>Endereço</legend>
+
+        <label for="endereco">Endereço</label>
+        <input id="endereco" name="endereco" type="text" required />
+
+        <label for="cep">CEP</label>
+        <input id="cep" name="cep" type="text" inputmode="numeric" required pattern="\d{5}-?\d{3}" placeholder="00000-000" />
+
+        <label for="cidade">Cidade</label>
+        <input id="cidade" name="cidade" type="text" required />
+
+        <label for="estado">Estado</label>
+        <select id="estado" name="estado" required>
+          <option value="">Selecione</option>
+          <option value="SP">SP</option>
+          <option value="RJ">RJ</option>
+          <option value="MG">MG</option>
+          <option value="BA">BA</option>
+        </select>
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferências</legend>
+        <label>
+          <input type="checkbox" name="newsletter" /> Quero receber newsletter
+        </label>
+      </fieldset>
+
+      <p class="form-actions">
+        <button type="submit">Enviar cadastro</button>
+        <button type="reset">Limpar</button>
+      </p>
+    </form>
+
+    <section id="feedback" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="ano3"></span> ONG Exemplo.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
